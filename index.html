@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hearts2Hearts!</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #fafafa;
+    }
+    nav.navbar {
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .hero {
+      background: linear-gradient(120deg, #fbd3e9, #bbd2c5);
+      padding: 60px 20px;
+      border-radius: 12px;
+      margin-top: 20px;
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      color: #222;
+    }
+    .hero p {
+      font-size: 1.1rem;
+      color: #444;
+    }
+    .btn-hero {
+      margin-top: 20px;
+    }
+    .card {
+      border: none;
+      border-radius: 12px;
+      overflow: hidden;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+    }
+    .card-title {
+      font-weight: 600;
+      color: #333;
+    }
+    .card-text {
+      font-size: 0.9rem;
+      color: #555;
+    }
+  </style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg bg-light">
+  <div class="container-fluid">
+    <a class="navbar-brand fw-bold" href="#">Hearts2Hearts</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+      aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="https://www.instagram.com/hearts2hearts">Instagram</a></li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Songs</a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="https://youtu.be/hJ9Wp3PO3c8?si=7x0hM89GJQE1hblN">Butterfly</a></li>
+            <li><a class="dropdown-item" href="https://youtu.be/n7kFRxFIPrI?si=3HpAZp3BDQctqvrD">Style</a></li>
+            <li><a class="dropdown-item" href="https://youtu.be/PqXhfRf3aYs?si=RQu4XF8VvVi4Fl_x">Cover</a></li>
+          </ul>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search">
+        <button class="btn btn-outline-primary" type="submit">Search</button>
+      </form>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="container hero">
+  <div class="row align-items-center">
+    <div class="col-lg-6">
+      <h1>Annyeong! <br> Welcome to Hearts2Hearts World!</h1>
+      <p class="mt-3">Girlgroup ceria, energic, dan fantastis! Yuk, jelajahi dunia Hearts2Hearts bersama kami.</p>
+      <a href="https://en.wikipedia.org/wiki/Hearts2Hearts" class="btn btn-primary btn-hero">Jelajah Disini</a>
+    </div>
+    <div class="col-lg-6 text-center d-none d-lg-block">
+      <img src="https://wallpapercave.com/wp/wp15130042.webp" alt="Hearts2Hearts" class="img-fluid rounded">
+    </div>
+  </div>
+</div>
+
+<!-- Cards -->
+<main class="container my-5">
+  <div class="row g-4">
+    
+    <!-- Jiwoo -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://www.mainichikpop.com/wp-content/uploads/2025/02/JIWOO-1-1536x1024.jpeg" class="card-img-top" alt="Jiwoo">
+        <div class="card-body">
+          <h5 class="card-title">Jiwoo 🌸</h5>
+          <p class="card-text">Leader dengan latar belakang balet, tegas namun kalem.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Yuha -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://www.mainichikpop.com/wp-content/uploads/2025/02/YUHA-2-768x512.jpeg" class="card-img-top" alt="Yuha">
+        <div class="card-body">
+          <h5 class="card-title">Yuha 🎤</h5>
+          <p class="card-text">Vokalist dengan suara indah, fans Disney sejati.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Juun -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://tse4.mm.bing.net/th/id/OIP.6V6PGbGu1f2KN5eXBlD1dAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3" class="card-img-top" alt="Juun">
+        <div class="card-body">
+          <h5 class="card-title">Juun 💃</h5>
+          <p class="card-text">Main dancer dengan suara husky, dijuluki "Super Cutie".</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Ian -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://th.bing.com/th/id/OIP.8k_v6MPNpzdeQ_YZkhyvNQHaEL?w=273&h=180&c=7&r=0&o=5&dpr=1.3&pid=1.7" class="card-img-top" alt="Ian">
+        <div class="card-body">
+          <h5 class="card-title">Ian</h5>
+          <p class="card-text">Mood maker dengan visual menarik, mantan model anak-anak.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Carmen -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://assets.pikiran-rakyat.com/crop/0x0:0x0/1200x675/photo/2025/03/07/890975575.jpg" class="card-img-top" alt="Carmen">
+        <div class="card-body">
+          <h5 class="card-title">Carmen ☀️</h5>
+          <p class="card-text">Idol asal Indonesia, ceria dan energik, rapper berbakat.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- A-na -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://pbs.twimg.com/media/GkUa8W7XAAEI3yi?format=jpg&name=4096x4096" class="card-img-top" alt="A-na">
+        <div class="card-body">
+          <h5 class="card-title">A-na 🔥</h5>
+          <p class="card-text">Rapper energik dengan julukan "Firecracker".</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Stella -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://www.allkpop.com/upload/2025/02/content/171221/1739812885-image.png" class="card-img-top" alt="Stella">
+        <div class="card-body">
+          <h5 class="card-title">Stella 🎸</h5>
+          <p class="card-text">Bisa main gitar, bass, drum, ekstrovert, suka game.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Yeon -->
+    <div class="col-sm-6 col-md-4 col-lg-3">
+      <div class="card h-100">
+        <img src="https://i.pinimg.com/originals/3d/38/7f/3d387f8df58804c01cf641e3117bed14.jpg" class="card-img-top" alt="Yeon">
+        <div class="card-body">
+          <h5 class="card-title">Yeon 🎶</h5>
+          <p class="card-text">Maknae dengan suara merdu, ditemukan lewat DM casting.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</main>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
